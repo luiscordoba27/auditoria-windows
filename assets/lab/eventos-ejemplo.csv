@@ -1,0 +1,7 @@
+TimeCreated,Id,Result,ProviderName,RecordId
+2026-12-16 15:30,4625,Inicio fallido,Microsoft-Windows-Security-Auditing,101
+2026-12-18 07:58,4624,Inicio correcto,Microsoft-Windows-Security-Auditing,102
+2026-12-18 08:11,4625,Inicio fallido,Microsoft-Windows-Security-Auditing,103
+2026-12-18 08:13,4625,Inicio fallido,Microsoft-Windows-Security-Auditing,104
+2026-12-18 08:19,4625,Inicio fallido,Microsoft-Windows-Security-Auditing,105
+2026-12-18 08:22,4624,Inicio correcto,Microsoft-Windows-Security-Auditing,106

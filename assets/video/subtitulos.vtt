@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:20.000
+Auditar es revisar evidencias y documentar hallazgos, no sacar conclusiones precipitadas.
+
+00:00:20.000 --> 00:00:35.000
+No borres registros ni modifiques políticas de seguridad.
+
+00:00:35.000 --> 00:00:55.000
+Verifica que puedes consultar el registro Security con permisos autorizados.
+
+00:00:55.000 --> 00:01:15.000
+El evento 4625 registra fallos de acceso; por sí solo no confirma una intrusión.
+
+00:01:15.000 --> 00:01:40.000
+El filtro define el registro, el ID y el comienzo del intervalo.
+
+00:01:40.000 --> 00:02:05.000
+Compara el mismo equipo, registro e intervalo. Si no hay coincidencias, revisa alcance y auditoría.
+
+00:02:05.000 --> 00:02:25.000
+Resultado del filtro 4625 en 24 horas: tres eventos coincidentes.
+
+00:02:25.000 --> 00:02:50.000
+Una secuencia temporal es una pista. No es una confirmación de ataque.
+
+00:02:50.000 --> 00:03:10.000
+Si no aparecen eventos, revisa permisos, retención y política con el responsable de TI.
+
+00:03:10.000 --> 00:03:35.000
+Consulta la ficha y completa la actividad interactiva AuditLab Windows.
